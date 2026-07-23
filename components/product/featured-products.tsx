@@ -1,8 +1,8 @@
-"use client"
+"use client";
 
-import Link from "next/link"
-import { ShoppingCart, Heart } from "lucide-react"
-import { useState } from "react"
+import Link from "next/link";
+import { ShoppingCart, Heart } from "lucide-react";
+import { useState } from "react";
 
 const products = [
   {
@@ -47,30 +47,38 @@ const products = [
     image: "/Casual Cotton2.jpg",
     rating: 4.6,
   },
-]
+];
 
 export default function FeaturedProducts() {
-  const [wishlist, setWishlist] = useState<number[]>([])
+  const [wishlist, setWishlist] = useState<number[]>([]);
 
   const toggleWishlist = (id: number) => {
-    setWishlist((prev) => (prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id]))
-  }
+    setWishlist((prev) =>
+      prev.includes(id) ? prev.filter((item) => item !== id) : [...prev, id],
+    );
+  };
 
   return (
     <section className="py-24 px-4 sm:px-6 lg:px-8 bg-secondary/30">
       <div className="max-w-7xl mx-auto">
         <div className="mb-16 animate-fadeIn">
-          <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-4">Featured Collection</h2>
+          <h2 className="text-4xl md:text-5xl font-light tracking-tight mb-4">
+            Featured Collection
+          </h2>
           <p className="text-muted-foreground max-w-2xl">
-            Handpicked essentials that define contemporary minimalism. Quality, comfort, and timeless design in every
-            piece.
+            Handpicked essentials that define contemporary minimalism. Quality,
+            comfort, and timeless design in every piece.
           </p>
         </div>
 
         {/* Product Grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {products.map((product, idx) => (
-            <Link key={product.id} href={`/products/${product.id}`} className="group">
+            <Link
+              key={product.id}
+              href={`/products/${product.id}`}
+              className="group"
+            >
               <div
                 className="bg-white rounded-lg overflow-hidden border border-border hover:border-foreground/20 hover:shadow-lg transition-all duration-300 animate-fadeIn"
                 style={{ animationDelay: `${idx * 50}ms` }}
@@ -89,8 +97,8 @@ export default function FeaturedProducts() {
                   )}
                   <button
                     onClick={(e) => {
-                      e.preventDefault()
-                      toggleWishlist(product.id)
+                      e.preventDefault();
+                      toggleWishlist(product.id);
                     }}
                     className="absolute top-3 left-3 p-2 bg-white/80 hover:bg-white rounded-full transition-all opacity-0 group-hover:opacity-100 transform group-hover:scale-110"
                   >
@@ -118,8 +126,8 @@ export default function FeaturedProducts() {
                     </div>
                     <button
                       onClick={(e) => {
-                        e.preventDefault()
-                        console.log("Added to cart:", product.name)
+                        e.preventDefault();
+                        console.log("Added to cart:", product.name);
                       }}
                       className="p-2 bg-primary text-primary-foreground rounded hover:opacity-90 transition-all transform hover:scale-110"
                     >
@@ -133,5 +141,5 @@ export default function FeaturedProducts() {
         </div>
       </div>
     </section>
-  )
+  );
 }

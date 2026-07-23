@@ -1,4 +1,6 @@
 import { Mail, Phone, MapPin, Facebook, Twitter, Instagram } from "lucide-react"
+import Link from "next/link"
+import Logo from "@/components/layout/logo"
 
 export default function Footer() {
   return (
@@ -7,12 +9,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="space-y-4 animate-slideInLeft">
-            <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-primary rounded flex items-center justify-center">
-                <span className="text-primary-foreground font-bold">N</span>
-              </div>
-              <span className="font-semibold">NEXUS</span>
-            </div>
+            <Logo />
             <p className="text-sm text-muted-foreground">Premium minimalist apparel for the modern individual.</p>
             <div className="flex gap-3 pt-4">
               <a href="#" className="p-2 hover:bg-secondary rounded-lg transition-colors hover:scale-110 transform">
@@ -32,36 +29,36 @@ export default function Footer() {
             <h4 className="font-semibold mb-4">Shop</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a
+                <Link
                   href="/products"
                   className="hover:text-foreground transition-colors hover:translate-x-1 inline-block"
                 >
                   All Products
-                </a>
+                </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/products?category=Pants"
                   className="hover:text-foreground transition-colors hover:translate-x-1 inline-block"
                 >
                   Pants
-                </a>
+                </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/products?category=Shirts"
                   className="hover:text-foreground transition-colors hover:translate-x-1 inline-block"
                 >
                   Shirts
-                </a>
+                </Link>
               </li>
               <li>
-                <a
+                <Link
                   href="/products?category=Outerwear"
                   className="hover:text-foreground transition-colors hover:translate-x-1 inline-block"
                 >
                   Outerwear
-                </a>
+                </Link>
               </li>
             </ul>
           </div>
@@ -71,24 +68,24 @@ export default function Footer() {
             <h4 className="font-semibold mb-4">Information</h4>
             <ul className="space-y-2 text-sm text-muted-foreground">
               <li>
-                <a href="#" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
+                <Link href="/about" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
                   About Us
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
+                <Link href="/about#returns" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
                   Returns
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
+                <Link href="/about#shipping" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
                   Shipping
-                </a>
+                </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
+                <Link href="/about#privacy" className="hover:text-foreground transition-colors hover:translate-x-1 inline-block">
                   Privacy
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

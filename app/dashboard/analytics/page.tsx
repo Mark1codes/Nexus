@@ -1,6 +1,6 @@
 "use client"
 
-import DashboardLayout from "@/components/dashboard-layout"
+import DashboardLayout from "@/components/dashboard/dashboard-layout"
 import { BarChart3, TrendingUp } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 

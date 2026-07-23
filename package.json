@@ -2,14 +2,15 @@
   "name": "Nexus",
   "version": "0.1.0",
   "private": true,
-  "scripts": {
+  "scripts": { 
     "build": "next build",
     "dev": "next dev",
+    "cypress:open": "cypress open",
     "lint": "eslint .",
     "start": "next start"
   },
   "dependencies": {
-    "@hookform/resolvers": "^3.10.0",
+    "@hookform/resolvers": "^3 .10.0",
     "@radix-ui/react-accordion": "1.2.2",
     "@radix-ui/react-alert-dialog": "1.1.4",
     "@radix-ui/react-aspect-ratio": "1.1.1",

@@ -28,7 +28,7 @@ export default function ReferralProgram() {
       </div>
 
       <div className="space-y-4">
-        <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2 gap-3 sm:gap-4">
           <Card className="p-3 sm:p-4 bg-white">
             <p className="text-xs sm:text-sm text-muted-foreground mb-2">Your Referral Code</p>
             <div className="flex gap-2">
@@ -45,7 +45,7 @@ export default function ReferralProgram() {
           </Card>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-4 border-t">
+        <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3 gap-3 pt-4 border-t">
           {[
             { title: "Share", desc: "Send code to friends" },
             { title: "They Buy", desc: "Get 10% off first order" },

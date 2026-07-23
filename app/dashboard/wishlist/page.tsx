@@ -1,4 +1,4 @@
-import DashboardLayout from "@/components/dashboard-layout"
+import DashboardLayout from "@/components/dashboard/dashboard-layout"
 import { Heart, ShoppingCart } from "lucide-react"
 import Link from "next/link"
 import { Button } from "@/components/ui/button"

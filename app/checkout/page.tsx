@@ -1,6 +1,6 @@
-import Header from "@/components/header"
-import CheckoutForm from "@/components/checkout-form"
-import Footer from "@/components/footer"
+import Header from "@/components/layout/header"
+import CheckoutForm from "@/components/cart/checkout-form"
+import Footer from "@/components/layout/footer"
 
 export default function CheckoutPage() {
   return (

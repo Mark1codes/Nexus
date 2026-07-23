@@ -5,6 +5,7 @@ import { ShoppingCart, Menu, X, User, LogOut } from "lucide-react"
 import { useState } from "react"
 import { useAuth } from "@/lib/auth-context"
 import { useRouter } from "next/navigation"
+import Logo from "@/components/layout/logo"
 
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -22,11 +23,8 @@ export default function Header() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           {/* Logo */}
-          <Link href="/" className="flex items-center gap-2 hover:opacity-80 transition-opacity">
-            <div className="w-8 h-8 bg-primary rounded flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-lg">N</span>
-            </div>
-            <span className="hidden sm:inline font-semibold text-sm tracking-tight">NEXUS</span>
+          <Link href="/" className="hover:opacity-80 transition-opacity">
+            <Logo />
           </Link>
 
           {/* Desktop Navigation */}
@@ -34,10 +32,10 @@ export default function Header() {
             <Link href="/products" className="text-sm font-medium hover:text-accent transition-colors">
               Shop
             </Link>
-            <Link href="#" className="text-sm font-medium hover:text-accent transition-colors">
+            <Link href="/about" className="text-sm font-medium hover:text-accent transition-colors">
               About
             </Link>
-            <Link href="#" className="text-sm font-medium hover:text-accent transition-colors">
+            <Link href="/about#contact" className="text-sm font-medium hover:text-accent transition-colors">
               Contact
             </Link>
           </nav>
@@ -74,10 +72,10 @@ export default function Header() {
             <Link href="/products" className="block px-4 py-2 text-sm hover:bg-secondary transition-colors">
               Shop
             </Link>
-            <Link href="#" className="block px-4 py-2 text-sm hover:bg-secondary transition-colors">
+            <Link href="/about" className="block px-4 py-2 text-sm hover:bg-secondary transition-colors">
               About
             </Link>
-            <Link href="#" className="block px-4 py-2 text-sm hover:bg-secondary transition-colors">
+            <Link href="/about#contact" className="block px-4 py-2 text-sm hover:bg-secondary transition-colors">
               Contact
             </Link>
             {user ? (

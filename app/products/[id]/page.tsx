@@ -1,6 +1,6 @@
-import Header from "@/components/header"
-import ProductDetail from "@/components/product-detail"
-import Footer from "@/components/footer"
+import Header from "@/components/layout/header"
+import ProductDetail from "@/components/product/product-detail"
+import Footer from "@/components/layout/footer"
 
 export default function ProductDetailPage({ params }: { params: { id: string } }) {
   return (

@@ -1,10 +1,10 @@
-import Header from "@/components/header"
-import Hero from "@/components/Landing"
-import FeaturedProducts from "@/components/featured-products"
-import ShopShowcase from "@/components/shop-showcase"
-import Footer from "@/components/footer"
-import FlashSaleBanner from "@/components/flash-sale-banner"
-import LiveChatWidget from "@/components/live-chat-widget"
+import Header from "@/components/layout/header"
+import Hero from "@/components/layout/Landing"
+import FeaturedProducts from "@/components/product/featured-products"
+import ShopShowcase from "@/components/layout/shop-showcase"
+import Footer from "@/components/layout/footer"
+import FlashSaleBanner from "@/components/layout/flash-sale-banner"
+import LiveChatWidget from "@/components/layout/live-chat-widget"
 
 export default function Home() {
   return (

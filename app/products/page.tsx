@@ -1,6 +1,6 @@
-import Header from "@/components/header"
-import ProductsGrid from "@/components/products-grid"
-import Footer from "@/components/footer"
+import Header from "@/components/layout/header"
+import ProductsGrid from "@/components/product/products-grid"
+import Footer from "@/components/layout/footer"
 
 export default function ProductsPage() {
   return (

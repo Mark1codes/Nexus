@@ -1,6 +1,6 @@
-import Header from "@/components/header"
-import CartContent from "@/components/cart-content"
-import Footer from "@/components/footer"
+import Header from "@/components/layout/header"
+import CartContent from "@/components/cart/cart-content"
+import Footer from "@/components/layout/footer"
 
 export default function CartPage() {
   return (

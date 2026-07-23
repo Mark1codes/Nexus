@@ -34,7 +34,7 @@ const allProducts = [
     name: "Casual Cotton T-Shirt",
     price: 35.99,
     category: "Knitwear",
-    image: "/casual-cotton-tshirt.jpg",
+    image: "/Casual Cotton2.jpg",
     rating: 4.6,
   },
   {

@@ -1,4 +1,4 @@
-import DashboardLayout from "@/components/dashboard-layout"
+import DashboardLayout from "@/components/dashboard/dashboard-layout"
 import { Badge } from "@/components/ui/badge"
 import { Card } from "@/components/ui/card"
 import { Package, Calendar, DollarSign } from "lucide-react"

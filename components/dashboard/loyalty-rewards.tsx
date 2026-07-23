@@ -10,7 +10,7 @@ export default function LoyaltyRewards() {
   const pointsPercentage = (pointsEarned / pointsNeeded) * 100
 
   return (
-    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 animate-slideInRight">
+    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 animate-slideInRight">
       <Card className="p-6 hover:shadow-lg transition-shadow">
         <div className="flex items-start justify-between mb-4">
           <div>

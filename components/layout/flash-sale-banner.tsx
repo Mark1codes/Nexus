@@ -34,14 +34,14 @@ export default function FlashSaleBanner() {
   }, [])
 
   return (
-    <Card className="bg-linear-to-r from-accent via-accent/80 to-accent/60 text-accent-foreground overflow-hidden animate-fadeIn">
+    <Card className="bg-linear-to-r from-accent via-accent/80 to-accent/60 text-white overflow-hidden animate-fadeIn">
       <div className="p-4 sm:p-6">
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <Zap className="w-6 h-6 sm:w-8 sm:h-8 shrink-0" />
             <div>
               <h3 className="font-bold text-lg sm:text-xl">Flash Sale</h3>
-              <p className="text-sm sm:text-base opacity-90">Up to 40% off on selected items</p>
+              <p className="text-sm sm:text-base text-white/85">Up to 40% off on selected items</p>
             </div>
           </div>
 
@@ -53,10 +53,10 @@ export default function FlashSaleBanner() {
                 { label: "S", value: String(timeLeft.seconds).padStart(2, "0") },
               ].map((unit) => (
                 <div key={unit.label} className="text-center">
-                  <div className="bg-black/20 rounded px-2 py-1 font-mono font-bold text-sm sm:text-base">
+                  <div className="bg-black/25 rounded px-2 py-1 font-mono font-bold text-sm sm:text-base">
                     {unit.value}
                   </div>
-                  <span className="text-xs opacity-75">{unit.label}</span>
+                  <span className="text-xs text-white/80">{unit.label}</span>
                 </div>
               ))}
             </div>

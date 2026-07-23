@@ -27,11 +27,17 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const login = async (email: string, password: string) => {
     setIsLoading(true)
     await new Promise((resolve) => setTimeout(resolve, 1000))
+    const localPart = email.split("@")[0]
+    const firstPart = localPart.split(/[._\d-]/)[0]
+    const firstName = firstPart.toLowerCase().startsWith("mark")
+      ? "Mark"
+      : firstPart.charAt(0).toUpperCase() + firstPart.slice(1)
+
     setUser({
       id: "user-1",
       email,
-      name: email.split("@")[0],
-      avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=${email}`,
+      name: firstName,
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120&h=120",
     })
     setIsLoading(false)
   }
@@ -39,11 +45,12 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const signup = async (email: string, password: string, name: string) => {
     setIsLoading(true)
     await new Promise((resolve) => setTimeout(resolve, 1000))
+    const firstName = name.trim().split(/\s+/)[0]
     setUser({
       id: "user-" + Math.random().toString(36).substr(2, 9),
       email,
-      name,
-      avatar: `https://api.dicebear.com/7.x/avataaars/svg?seed=${email}`,
+      name: firstName,
+      avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=120&h=120",
     })
     setIsLoading(false)
   }
